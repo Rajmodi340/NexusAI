@@ -7,11 +7,12 @@ import { getAuth, GithubAuthProvider, GoogleAuthProvider } from "firebase/auth";
 // Your web app's Firebase configuration
 const firebaseConfig = {
   apiKey:import.meta.env.VITE_FIREBASE_API_KEY ,
-  // authDomain: add your auth domain,
-  // projectId: add your project id,
-  // storageBucket: add your storage bucket,
-  // messagingSenderId: add your,
-  // appId: add your
+  
+  authDomain: "nexusai-3ea7c.firebaseapp.com",
+  projectId: "nexusai-3ea7c",
+  storageBucket: "nexusai-3ea7c.firebasestorage.app",
+  messagingSenderId: "741933446360",
+  appId: "1:741933446360:web:e57ee00d4c0a2d3ed513ad"
 };
 
 // Initialize Firebase
